@@ -216,7 +216,7 @@ with c1:
 - How compact or spread out is their shape?
 - How many defenders are behind the ball?
 - How far are attackers from their own goal?
-- How much on-ball or support threat do they give away?
+- How much opponent threat within 6 seconds?
 - How do they compare to other Premier League teams?
 - What are the team's strengths and weaknesses in susceptibility to counter attacks?
         """)
