@@ -326,7 +326,7 @@ render_flow([
           'Question is about team shape at the moment of ball loss.'
           '<div class="quote">"→ Call <b>get_susceptibility_summary</b>"</div>', "f-llm"),
     frame("Frame 3", "⚙️ Function runs", "ab-fn", "get_susceptibility_summary()",
-          'Fetches Arsenal\'s z-scores: compactness, spread, defenders behind ball, '
+          'Fetches Arsenal\'s z-scores: compactness, defenders behind ball, '
           'opponet threat.<div class="quote">"Arsenal\'s defensive coverage area at loss '
           'is poor (z = −1.2). Attackers are far from goal (z = −0.9)…"</div>', "f-function"),
     frame("Frame 4", "🤖 LLM — Call 2", "ab-llm", "Reads result, writes final answer",
@@ -426,7 +426,7 @@ render_flow([
           'Question is about how the team responds during the danger window.'
           '<div class="quote">"→ Call <b>get_reaction_summary</b>"</div>', "f-llm"),
     frame("Frame 3", "⚙️ Function runs", "ab-fn", "get_reaction_summary()",
-          'Fetches Man City\'s z-scores: reaction time, dangerous windows, spread '
+          'Fetches Man City\'s z-scores: reaction time, dangerous windows, '
           'at start/end of danger window.'
           '<div class="quote">"Man City have an excellent reaction time (z = 1.1). '
           'Coverage area tightens significantly during the danger window…"</div>',
