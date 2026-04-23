@@ -241,7 +241,6 @@ with c2:
         st.markdown("""
 - How fast does the team react to a counter attack?
 - How many dangerous windows do they concede?
-- How compact are they at the start vs end of a danger window?
 - How many defenders recover behind the ball?
 - Does their shape improve during the danger window?
 - How do they compare to other Premier League teams?
@@ -268,7 +267,7 @@ with c3:
         st.markdown("""
 - What is a dangerous counter attack window?
 - What does reaction time mean?
-- What is a convex hull / defensive coverage area?
+- What is a defensive area?
 - Why does team spread or compactness matter?
 - What is opponent threat?
 - How are z-scores used and what do they mean?
