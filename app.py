@@ -270,7 +270,7 @@ with c3:
 - What does reaction time mean?
 - What is a convex hull / defensive coverage area?
 - Why does team spread or compactness matter?
-- What is on-ball or support threat?
+- What is opponent threat?
 - How are z-scores used and what do they mean?
         """)
     with st.expander("❌  Cannot answer"):
@@ -328,7 +328,7 @@ render_flow([
           '<div class="quote">"→ Call <b>get_susceptibility_summary</b>"</div>', "f-llm"),
     frame("Frame 3", "⚙️ Function runs", "ab-fn", "get_susceptibility_summary()",
           'Fetches Arsenal\'s z-scores: compactness, spread, defenders behind ball, '
-          'on-ball threat.<div class="quote">"Arsenal\'s defensive coverage area at loss '
+          'opponet threat.<div class="quote">"Arsenal\'s defensive coverage area at loss '
           'is poor (z = −1.2). Attackers are far from goal (z = −0.9)…"</div>', "f-function"),
     frame("Frame 4", "🤖 LLM — Call 2", "ab-llm", "Reads result, writes final answer",
           "Receives the stats. Responds in 2 sentences grounded in the data.", "f-llm"),
@@ -381,21 +381,21 @@ st.markdown(
 )
 render_flow([
     frame("Frame 1", "👤 User", "ab-user", "Asks about a concept",
-          '<div class="quote">"What does on-ball threat mean in this context?"</div>',
+          '<div class="quote">"What does opponent threat mean in this context?"</div>',
           "f-user"),
     frame("Frame 2", "🤖 LLM — Call 1", "ab-llm", "Reads question + tools, decides",
           'This is a concept question, not team specific stats.'
           '<div class="quote">"→ Call <b>search_defensive_transition_knowledge</b>'
-          ' with query = \'on-ball threat\'"</div>', "f-llm"),
+          ' with query = \'opponent threat\'"</div>', "f-llm"),
     frame("Frame 3", "⚙️ Function runs", "ab-fn", "search_defensive_transition_knowledge()",
           'Searches knowledge base embeddings, returns top 5 matching Q&amp;A results.'
-          '<div class="quote">"On-ball threat measures the danger posed by the opponent '
+          '<div class="quote">"Opponent threat measures the danger posed by the opponent '
           'who receives the ball after the turnover…"</div>', "f-function"),
     frame("Frame 4", "🤖 LLM — Call 2", "ab-llm", "Reads result, writes final answer",
           "Composes a clear short explanation from the knowledge base results.",
           "f-llm"),
     frame("Frame 5", "👤 User sees answer", "ab-user", "Concept explained",
-          '<div class="quote">"On-ball threat measures how much immediate danger the '
+          '<div class="quote">"Opponent threat measures how much immediate danger the '
           'opponent creates right after winning possession. A high average means the team '
           'consistently gives the ball away in dangerous positions."</div>', "f-user"),
 ])
