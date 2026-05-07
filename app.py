@@ -225,8 +225,6 @@ with c1:
 - How the team *reacts after* the loss → switch to Reaction quality
 - Individual player performance
 - Specific matches or opponents
-- Other seasons (2024/25 only)
-- Attacking or pressing phases
         """)
 
 with c2:
